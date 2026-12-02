@@ -12,7 +12,7 @@ import javax.swing.table.DefaultTableModel;
 
 /**
  *
- * @author Rudy Anonuevo
+ * 
  */
 public class StockFrame extends JFrame implements ActionListener {
     private final InventoryManager manager;
